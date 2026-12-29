@@ -10,7 +10,7 @@
 <div align="center">
 
 <details>
-<summary><img src="https://famicom-profile-readmes.vercel.app/api/command?lang=en&amp;text=USE+SKILLS&amp;hint=Skills" width="90%" alt="USE SKILLS" /></summary>
+<summary><picture><img src="https://famicom-profile-readmes.vercel.app/api/command?lang=en&amp;text=USE+SKILLS&amp;hint=Skills" width="90%" alt="USE SKILLS" /></picture></summary>
 
 <!-- The first 24 skills are shown, the rest are counted as +N -->
 
@@ -19,7 +19,7 @@
 </details>
 
 <details>
-<summary><img src="https://famicom-profile-readmes.vercel.app/api/command?lang=en&amp;text=TALK&amp;hint=Contact" width="90%" alt="TALK" /></summary>
+<summary><picture><img src="https://famicom-profile-readmes.vercel.app/api/command?lang=en&amp;text=TALK&amp;hint=Contact" width="90%" alt="TALK" /></picture></summary>
 
 <img src="https://famicom-profile-readmes.vercel.app/api/talk?char=hero&amp;lang=en&amp;name=OGISON&amp;text=Awaiting+your+reply." width="768" alt="Awaiting your reply." />
 
@@ -30,7 +30,7 @@
 </details>
 
 <details>
-<summary><img src="https://famicom-profile-readmes.vercel.app/api/command?lang=en&amp;text=SEARCH&amp;hint=%3F%3F%3F" width="90%" alt="SEARCH" /></summary>
+<summary><picture><img src="https://famicom-profile-readmes.vercel.app/api/command?lang=en&amp;text=SEARCH&amp;hint=%3F%3F%3F" width="90%" alt="SEARCH" /></picture></summary>
 
 <img src="https://famicom-profile-readmes.vercel.app/api/message?lang=en&amp;text=Something+is+hidden+here...,Up+up+down+down!" width="768" alt="Something is hidden here... Up up down down!" />
 
@@ -43,11 +43,6 @@
 <details>
 <summary>↓</summary>
 <img src="https://famicom-profile-readmes.vercel.app/api/chest?char=hero&amp;lang=en" width="768" alt="You opened the chest! But it was empty..." />
-
-<details>
-<summary><img src="https://famicom-profile-readmes.vercel.app/api/command?lang=en&amp;text=SEARCH+AGAIN&amp;hint=%3F%3F%3F" width="90%" alt="SEARCH AGAIN" /></summary>
-<img src="https://famicom-profile-readmes.vercel.app/api/message?lang=en&amp;text=It+had+a+false+bottom!,Got+the+LEGENDARY+COFFEE!" width="768" alt="It had a false bottom! Got the LEGENDARY COFFEE!" />
-</details>
 </details>
 </details>
 </details>
